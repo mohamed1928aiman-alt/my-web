@@ -1,0 +1,3323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MR/Aiman Habib - دراسات</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+    color:#222;
+}
+
+button,input,select{
+    font-family:inherit;
+}
+
+.hidden{
+    display:none!important;
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#111827,#2563eb);
+    padding:20px;
+}
+
+.intro-box{
+    width:100%;
+    max-width:600px;
+}
+
+.logo{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:white;
+    color:#2563eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto 20px;
+    font-size:35px;
+    font-weight:bold;
+}
+
+.intro h1{
+    font-size:40px;
+    margin-bottom:12px;
+}
+
+.intro p{
+    font-size:20px;
+    margin:8px;
+}
+
+.intro button{
+    margin-top:25px;
+    padding:14px 40px;
+    border:0;
+    border-radius:10px;
+    background:white;
+    color:#2563eb;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ================= LOGIN ================= */
+
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:#eef2ff;
+}
+
+.login-box{
+    width:100%;
+    max-width:440px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 35px rgba(0,0,0,.12);
+}
+
+.login-box h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:8px;
+}
+
+.teacher{
+    text-align:center;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.field{
+    margin-bottom:16px;
+}
+
+.field label{
+    display:block;
+    margin-bottom:7px;
+    font-weight:bold;
+}
+
+.field input,
+.field select,
+.field textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:9px;
+    outline:none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus{
+    border-color:#2563eb;
+}
+
+.primary{
+    width:100%;
+    border:0;
+    background:#2563eb;
+    color:white;
+    padding:13px;
+    border-radius:9px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.secondary{
+    width:100%;
+    border:0;
+    background:#e5e7eb;
+    color:#222;
+    padding:13px;
+    border-radius:9px;
+    cursor:pointer;
+}
+
+/* ================= APP ================= */
+
+.app{
+    min-height:100vh;
+}
+
+.topbar{
+    height:70px;
+    background:#111827;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 25px;
+}
+
+.topbar h2{
+    font-size:22px;
+}
+
+.logout{
+    border:0;
+    background:#dc2626;
+    color:white;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.layout{
+    display:flex;
+    min-height:calc(100vh - 70px);
+}
+
+.sidebar{
+    width:280px;
+    background:white;
+    padding:22px 18px;
+    border-left:1px solid #ddd;
+}
+
+.profile-card{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.avatar{
+    width:75px;
+    height:75px;
+    background:#2563eb;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.profile-card h3{
+    margin-top:12px;
+}
+
+.profile-info{
+    margin-top:12px;
+    color:#555;
+    font-size:14px;
+    line-height:1.9;
+}
+
+.sidebar button{
+    width:100%;
+    border:0;
+    padding:12px;
+    margin-bottom:9px;
+    border-radius:8px;
+    background:#eef2ff;
+    cursor:pointer;
+    text-align:right;
+}
+
+.sidebar button:hover{
+    background:#dbeafe;
+}
+
+.content{
+    flex:1;
+    padding:25px;
+    max-width:1250px;
+}
+
+.page-title{
+    margin-bottom:22px;
+}
+
+.page-title h1{
+    font-size:28px;
+}
+
+.page-title p{
+    color:#666;
+    margin-top:6px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:18px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:22px;
+    box-shadow:0 3px 15px rgba(0,0,0,.06);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.number{
+    font-size:30px;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.section{
+    background:white;
+    border-radius:15px;
+    padding:22px;
+    margin-bottom:20px;
+    box-shadow:0 3px 15px rgba(0,0,0,.05);
+}
+
+.section h2{
+    margin-bottom:18px;
+}
+
+.exam-result{
+    background:#eff6ff;
+    border:1px solid #bfdbfe;
+    border-radius:12px;
+    padding:20px;
+}
+
+.result-score{
+    font-size:40px;
+    color:#2563eb;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.lesson{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    border:1px solid #eee;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.video-card{
+    border:1px solid #ddd;
+    border-radius:14px;
+    padding:15px;
+    margin-bottom:18px;
+}
+
+.video-card video{
+    width:100%;
+    max-height:500px;
+    border-radius:10px;
+    background:#000;
+    margin-top:12px;
+}
+
+.video-meta{
+    color:#666;
+    margin-top:7px;
+}
+
+.watchers{
+    margin-top:15px;
+    background:#f8fafc;
+    padding:15px;
+    border-radius:10px;
+}
+
+.watcher{
+    padding:9px;
+    border-bottom:1px solid #ddd;
+}
+
+.watcher:last-child{
+    border-bottom:0;
+}
+
+.admin-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+    gap:20px;
+}
+
+.student-row{
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:10px;
+    line-height:1.9;
+}
+
+.small-btn{
+    border:0;
+    padding:8px 12px;
+    border-radius:7px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+.delete-btn{
+    border:0;
+    padding:8px 12px;
+    border-radius:7px;
+    background:#dc2626;
+    color:white;
+    cursor:pointer;
+    margin-top:8px;
+}
+
+.code-box{
+    background:#ecfdf5;
+    border:1px solid #86efac;
+    color:#166534;
+    padding:12px;
+    border-radius:9px;
+    margin-top:12px;
+    font-weight:bold;
+    direction:ltr;
+    text-align:center;
+    font-size:20px;
+    letter-spacing:2px;
+}
+
+.lock-box{
+    background:#fff7ed;
+    border:1px solid #fed7aa;
+    border-radius:12px;
+    padding:18px;
+    text-align:center;
+    margin-top:15px;
+}
+
+.empty{
+    text-align:center;
+    color:#777;
+    padding:20px;
+}
+
+.notification{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    background:#111827;
+    color:white;
+    padding:14px 20px;
+    border-radius:10px;
+    display:none;
+    z-index:9999;
+}
+
+.profile-title{
+    color:#2563eb;
+    margin:20px 0 12px;
+    font-size:20px;
+}
+
+.parent-box{
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    padding:15px;
+    margin-top:15px;
+}
+
+.parent-box h3{
+    margin-bottom:12px;
+    color:#2563eb;
+}
+
+@media(max-width:800px){
+
+    .layout{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        border-left:0;
+        border-bottom:1px solid #ddd;
+    }
+
+    .content{
+        padding:15px;
+    }
+
+    .topbar{
+        padding:0 12px;
+    }
+
+    .topbar h2{
+        font-size:17px;
+    }
+
+    .intro h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= INTRO ================= -->
+
+<div id="intro" class="intro">
+
+<div class="intro-box">
+
+<div class="logo">AH</div>
+
+<h1>MR/Aiman Habib</h1>
+
+<p>منصة دراسات</p>
+
+<p>MR/Aiman Habib</p>
+
+<p>01010174173</p>
+
+<button onclick="showLogin()">
+دخول المنصة
+</button>
+
+</div>
+
+</div>
+
+
+<!-- ================= LOGIN ================= -->
+
+<div id="loginPage" class="login-page hidden">
+
+<div class="login-box">
+
+<h2>MR/Aiman Habib</h2>
+
+<div class="teacher">
+منصة الدراسات
+<br>
+المادة: دراسات
+</div>
+
+<div class="field">
+<label>اسم المستخدم</label>
+<input id="loginUsername" type="text" placeholder="اسم المستخدم">
+</div>
+
+<div class="field">
+<label>كلمة المرور</label>
+<input id="loginPassword" type="password" placeholder="كلمة المرور">
+</div>
+
+<button class="primary" onclick="login()">
+تسجيل الدخول
+</button>
+
+<br><br>
+
+<button class="secondary" onclick="showRegister()">
+إنشاء حساب طالب
+</button>
+
+</div>
+</div>
+
+
+<!-- ================= REGISTER ================= -->
+
+<div id="registerPage" class="login-page hidden">
+
+<div class="login-box">
+
+<h2>إنشاء حساب طالب</h2>
+
+<br>
+
+<div class="field">
+<label>الاسم الكامل</label>
+<input id="regName" type="text">
+</div>
+
+<div class="field">
+<label>اسم المستخدم</label>
+<input id="regUsername" type="text">
+</div>
+
+<div class="field">
+<label>كلمة المرور</label>
+<input id="regPassword" type="password">
+</div>
+
+<div class="field">
+<label>رقم هاتف الطالب</label>
+<input id="regPhone" type="tel" placeholder="01000000000">
+</div>
+
+<div class="field">
+<label>الصف الدراسي</label>
+
+<select id="regClass">
+
+<option value="">اختر الصف</option>
+
+<option>أولى إعدادي</option>
+<option>ثانية إعدادي</option>
+<option>ثالثة إعدادي</option>
+<option>أولى ثانوي</option>
+<option>ثانية ثانوي</option>
+<option>ثالثة ثانوي</option>
+
+</select>
+</div>
+
+
+<div class="profile-title">
+بيانات ولي الأمر
+</div>
+
+<div class="field">
+<label>اسم ولي الأمر</label>
+<input id="regParentName" type="text">
+</div>
+
+<div class="field">
+<label>رقم هاتف ولي الأمر</label>
+<input id="regParentPhone" type="tel">
+</div>
+
+<button class="primary" onclick="registerStudent()">
+إنشاء الحساب
+</button>
+
+<br><br>
+
+<button class="secondary" onclick="showLogin()">
+العودة لتسجيل الدخول
+</button>
+
+</div>
+</div>
+
+
+<!-- ================= APP ================= -->
+
+<div id="app" class="app hidden">
+
+<div class="topbar">
+
+<h2>
+MR/Aiman Habib | دراسات
+</h2>
+
+<button class="logout" onclick="logout()">
+تسجيل الخروج
+</button>
+
+</div>
+
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="profile-card">
+
+<div id="avatar" class="avatar">
+A
+</div>
+
+<h3 id="sideName">
+الطالب
+</h3>
+
+<div class="profile-info">
+
+<div id="sideUsername"></div>
+<div id="sideClass"></div>
+<div id="sidePhone"></div>
+
+<div>
+المادة: دراسات
+</div>
+
+<div>
+المدرس: MR/Aiman Habib
+</div>
+
+</div>
+</div>
+
+
+<button onclick="studentHome()">
+🏠 الرئيسية
+</button>
+
+<button onclick="showResult()">
+📊 نتيجة آخر امتحان
+</button>
+
+<button onclick="showLessons()">
+📅 مواعيد الدروس
+</button>
+
+<button onclick="showVideos()">
+🎥 الفيديوهات
+</button>
+
+<button onclick="showProfile()">
+👤 الملف الشخصي
+</button>
+
+<button
+id="adminBtn"
+class="hidden"
+onclick="showAdmin()">
+
+⚙️ لوحة الأدمن
+
+</button>
+
+</aside>
+
+
+<main id="content" class="content">
+</main>
+
+</div>
+</div>
+
+
+<div id="notification" class="notification"></div>
+
+
+<script>
+
+/* =====================================================
+DATABASE
+===================================================== */
+
+const DB = {
+
+getStudents(){
+return JSON.parse(
+localStorage.getItem("students") || "[]"
+);
+},
+
+saveStudents(data){
+localStorage.setItem(
+"students",
+JSON.stringify(data)
+);
+},
+
+getLessons(){
+return JSON.parse(
+localStorage.getItem("lessons") || "[]"
+);
+},
+
+saveLessons(data){
+localStorage.setItem(
+"lessons",
+JSON.stringify(data)
+);
+},
+
+getExams(){
+return JSON.parse(
+localStorage.getItem("exams") || "[]"
+);
+},
+
+saveExams(data){
+localStorage.setItem(
+"exams",
+JSON.stringify(data)
+);
+},
+
+getVideos(){
+return JSON.parse(
+localStorage.getItem("videos") || "[]"
+);
+},
+
+saveVideos(data){
+localStorage.setItem(
+"videos",
+JSON.stringify(data)
+);
+}
+
+};
+
+
+/* =====================================================
+ADMIN
+===================================================== */
+
+const ADMIN = {
+username:"admin",
+password:"123456"
+};
+
+let currentUser = null;
+
+
+/* =====================================================
+VIDEO CODE
+===================================================== */
+
+function generateVideoCode(){
+
+let code;
+
+do{
+
+code =
+"VID-" +
+Math.random()
+.toString(36)
+.substring(2,7)
+.toUpperCase() +
+"-" +
+Math.floor(
+1000 + Math.random()*9000
+);
+
+}while(
+DB.getStudents()
+.some(s => s.videoCode === code)
+);
+
+return code;
+}
+
+
+/* =====================================================
+HELPERS
+===================================================== */
+
+function notify(message){
+
+const box =
+document.getElementById("notification");
+
+box.textContent = message;
+
+box.style.display = "block";
+
+setTimeout(function(){
+
+box.style.display = "none";
+
+},2500);
+
+}
+
+
+function showOnly(id){
+
+[
+"intro",
+"loginPage",
+"registerPage",
+"app"
+].forEach(function(x){
+
+document
+.getElementById(x)
+.classList.add("hidden");
+
+});
+
+document
+.getElementById(id)
+.classList.remove("hidden");
+
+}
+
+
+function showLogin(){
+showOnly("loginPage");
+}
+
+function showRegister(){
+showOnly("registerPage");
+}
+
+
+function escapeHTML(text){
+
+return String(text ?? "")
+.replace(/&/g,"&amp;")
+.replace(/</g,"&lt;")
+.replace(/>/g,"&gt;")
+.replace(/"/g,"&quot;")
+.replace(/'/g,"&#039;");
+
+}
+
+
+function escapeAttr(text){
+return escapeHTML(text);
+}
+
+
+/* =====================================================
+REGISTER
+===================================================== */
+
+function registerStudent(){
+
+const name =
+document.getElementById("regName")
+.value.trim();
+
+const username =
+document.getElementById("regUsername")
+.value.trim();
+
+const password =
+document.getElementById("regPassword")
+.value;
+
+const phone =
+document.getElementById("regPhone")
+.value.trim();
+
+const className =
+document.getElementById("regClass")
+.value;
+
+const parentName =
+document.getElementById("regParentName")
+.value.trim();
+
+const parentPhone =
+document.getElementById("regParentPhone")
+.value.trim();
+
+
+if(
+!name ||
+!username ||
+!password ||
+!phone ||
+!className ||
+!parentName ||
+!parentPhone
+){
+
+notify("من فضلك أكمل جميع البيانات");
+
+return;
+}
+
+
+if(username === ADMIN.username){
+
+notify("اسم المستخدم محجوز");
+
+return;
+}
+
+
+const students = DB.getStudents();
+
+
+if(
+students.some(
+s => s.username === username
+)
+){
+
+notify("اسم المستخدم موجود بالفعل");
+
+return;
+}
+
+
+const student = {
+
+id:Date.now(),
+
+name:name,
+
+username:username,
+
+password:password,
+
+phone:phone,
+
+className:className,
+
+parentName:parentName,
+
+parentPhone:parentPhone,
+
+subject:"دراسات",
+
+lastExam:null,
+
+watchedVideos:[],
+
+videoCode:generateVideoCode()
+
+};
+
+
+students.push(student);
+
+DB.saveStudents(students);
+
+
+notify("تم إنشاء الحساب بنجاح");
+
+
+document.getElementById("regName").value="";
+document.getElementById("regUsername").value="";
+document.getElementById("regPassword").value="";
+document.getElementById("regPhone").value="";
+document.getElementById("regClass").value="";
+document.getElementById("regParentName").value="";
+document.getElementById("regParentPhone").value="";
+
+
+showLogin();
+
+}
+
+
+/* =====================================================
+LOGIN
+===================================================== */
+
+function login(){
+
+const username =
+document.getElementById("loginUsername")
+.value.trim();
+
+const password =
+document.getElementById("loginPassword")
+.value;
+
+
+if(
+username === ADMIN.username &&
+password === ADMIN.password
+){
+
+currentUser = {
+
+role:"admin",
+
+name:"MR/Aiman Habib",
+
+username:"admin"
+
+};
+
+openApp();
+
+showAdmin();
+
+return;
+}
+
+
+const students = DB.getStudents();
+
+
+const student =
+students.find(
+s =>
+s.username === username &&
+s.password === password
+);
+
+
+if(!student){
+
+notify(
+"اسم المستخدم أو كلمة المرور غير صحيحة"
+);
+
+return;
+}
+
+
+if(!student.videoCode){
+
+student.videoCode = generateVideoCode();
+
+DB.saveStudents(students);
+
+}
+
+
+currentUser = {
+
+role:"student",
+
+...student
+
+};
+
+
+openApp();
+
+studentHome();
+
+}
+
+
+/* =====================================================
+OPEN APP
+===================================================== */
+
+function openApp(){
+
+showOnly("app");
+
+const adminBtn =
+document.getElementById("adminBtn");
+
+
+if(currentUser.role === "admin"){
+
+adminBtn.classList.remove("hidden");
+
+}else{
+
+adminBtn.classList.add("hidden");
+
+}
+
+updateSidebar();
+
+}
+
+
+/* =====================================================
+SIDEBAR
+===================================================== */
+
+function updateSidebar(){
+
+if(currentUser.role === "admin"){
+
+document.getElementById("sideName")
+.textContent =
+"MR/Aiman Habib";
+
+document.getElementById("sideUsername")
+.textContent =
+"اسم المستخدم: admin";
+
+document.getElementById("sideClass")
+.textContent =
+"المدرس";
+
+document.getElementById("sidePhone")
+.textContent =
+"01010174173";
+
+document.getElementById("avatar")
+.textContent =
+"AH";
+
+return;
+}
+
+
+document.getElementById("sideName")
+.textContent =
+currentUser.name;
+
+document.getElementById("sideUsername")
+.textContent =
+"اسم المستخدم: " +
+currentUser.username;
+
+document.getElementById("sideClass")
+.textContent =
+"الصف: " +
+currentUser.className;
+
+document.getElementById("sidePhone")
+.textContent =
+"الهاتف: " +
+currentUser.phone;
+
+document.getElementById("avatar")
+.textContent =
+currentUser.name.charAt(0);
+
+}
+
+
+/* =====================================================
+STUDENT HOME
+===================================================== */
+
+function studentHome(){
+
+if(currentUser.role !== "student"){
+
+showAdmin();
+
+return;
+}
+
+
+const lessons =
+DB.getLessons()
+.filter(
+l =>
+l.className ===
+currentUser.className
+);
+
+
+const videos =
+DB.getVideos()
+.filter(
+v =>
+v.className === currentUser.className ||
+v.className === "كل الصفوف"
+);
+
+
+const content =
+document.getElementById("content");
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+أهلاً
+${escapeHTML(currentUser.name)}
+👋
+</h1>
+
+<p>
+مرحباً بك في منصة
+MR/Aiman Habib
+- مادة دراسات
+</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<h3>الصف الدراسي</h3>
+
+<div
+class="number"
+style="font-size:20px">
+
+${escapeHTML(
+currentUser.className
+)}
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>آخر نتيجة</h3>
+
+<div class="number">
+
+${
+currentUser.lastExam
+?
+escapeHTML(
+currentUser.lastExam.score
+)
+:
+"—"
+}
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>الفيديوهات</h3>
+
+<div class="number">
+${videos.length}
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>
+📅 مواعيد الدروس
+</h2>
+
+${
+lessons.length
+?
+lessons.map(l=>`
+
+<div class="lesson">
+
+<div>
+
+<b>
+${escapeHTML(l.title)}
+</b>
+
+<div>
+${escapeHTML(l.date)}
+</div>
+
+</div>
+
+<strong>
+${escapeHTML(l.time)}
+</strong>
+
+</div>
+
+`).join("")
+:
+`
+<div class="empty">
+لا توجد مواعيد دروس حالياً
+</div>
+`
+}
+
+</div>
+
+
+<div class="section">
+
+<h2>
+🎥 أحدث الفيديوهات
+</h2>
+
+${
+videos.length
+?
+videos
+.slice()
+.reverse()
+.slice(0,3)
+.map(v=>`
+
+<div class="video-card">
+
+<h3>
+🔒 ${escapeHTML(v.title)}
+</h3>
+
+<div class="video-meta">
+الفيديو محمي بكود الطالب الخاص بك.
+</div>
+
+</div>
+
+`).join("")
+:
+`
+<div class="empty">
+لا توجد فيديوهات حالياً
+</div>
+`
+}
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+RESULT
+===================================================== */
+
+function showResult(){
+
+if(currentUser.role !== "student") return;
+
+const result = currentUser.lastExam;
+
+const content =
+document.getElementById("content");
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+📊 نتيجة آخر امتحان
+</h1>
+
+<p>
+مادة دراسات
+-
+MR/Aiman Habib
+</p>
+
+</div>
+
+
+<div class="section">
+
+${
+result
+?
+`
+
+<div class="exam-result">
+
+<h2>
+${escapeHTML(result.examName)}
+</h2>
+
+<p style="margin-top:12px">
+الدرجة
+</p>
+
+<div class="result-score">
+${escapeHTML(result.score)}
+</div>
+
+<p style="margin-top:10px">
+
+التاريخ:
+${escapeHTML(result.date)}
+
+</p>
+
+</div>
+
+`
+:
+`
+
+<div class="empty">
+
+لم يتم إضافة نتيجة امتحان لك حتى الآن.
+
+</div>
+
+`
+}
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+LESSONS
+===================================================== */
+
+function showLessons(){
+
+if(currentUser.role !== "student") return;
+
+
+const lessons =
+DB.getLessons()
+.filter(
+l =>
+l.className ===
+currentUser.className
+);
+
+
+const content =
+document.getElementById("content");
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+📅 مواعيد الدروس
+</h1>
+
+<p>
+صف
+${escapeHTML(currentUser.className)}
+</p>
+
+</div>
+
+
+<div class="section">
+
+${
+lessons.length
+?
+lessons.map(l=>`
+
+<div class="lesson">
+
+<div>
+
+<h3>
+${escapeHTML(l.title)}
+</h3>
+
+<p>
+${escapeHTML(l.date)}
+</p>
+
+</div>
+
+<strong>
+${escapeHTML(l.time)}
+</strong>
+
+</div>
+
+`).join("")
+:
+`
+<div class="empty">
+لا توجد مواعيد حالياً
+</div>
+`
+}
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+VIDEOS
+===================================================== */
+
+function showVideos(){
+
+if(currentUser.role !== "student") return;
+
+
+const videos =
+DB.getVideos()
+.filter(
+v =>
+v.className === currentUser.className ||
+v.className === "كل الصفوف"
+);
+
+
+const content =
+document.getElementById("content");
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+🎥 فيديوهات دراسات
+</h1>
+
+<p>
+MR/Aiman Habib
+</p>
+
+</div>
+
+
+<div class="section">
+
+${
+videos.length
+?
+videos
+.slice()
+.reverse()
+.map(v=>`
+
+<div class="video-card">
+
+<h2>
+🔒 ${escapeHTML(v.title)}
+</h2>
+
+<div class="video-meta">
+
+الصف:
+${escapeHTML(v.className)}
+
+</div>
+
+<div class="video-meta">
+
+المدرس:
+MR/Aiman Habib
+
+</div>
+
+
+<div id="videoLock_${v.id}" class="lock-box">
+
+<h3>
+🔐 الفيديو مغلق
+</h3>
+
+<p style="margin:10px 0">
+أدخل كود الفيديو الخاص بحسابك لفتح الفيديو.
+</p>
+
+<input
+id="videoCode_${v.id}"
+type="password"
+placeholder="أدخل الكود"
+style="
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+margin-bottom:10px;
+direction:ltr;
+text-align:center;
+">
+
+<button
+class="primary"
+onclick="unlockVideo(${v.id})">
+
+فتح الفيديو
+
+</button>
+
+</div>
+
+
+<div
+id="videoPlayer_${v.id}"
+class="hidden">
+
+<video
+controls
+preload="metadata"
+onplay="markVideoWatched(${v.id})">
+
+<source
+src="${v.data}"
+type="${v.type || "video/mp4"}">
+
+المتصفح لا يدعم تشغيل الفيديو.
+
+</video>
+
+</div>
+
+</div>
+
+`).join("")
+:
+`
+<div class="empty">
+لا توجد فيديوهات متاحة لك
+</div>
+`
+}
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+UNLOCK VIDEO
+===================================================== */
+
+function unlockVideo(videoId){
+
+if(currentUser.role !== "student") return;
+
+
+const entered =
+document.getElementById(
+"videoCode_" + videoId
+).value.trim();
+
+
+if(!entered){
+
+notify("اكتب كود الفيديو");
+
+return;
+}
+
+
+const students = DB.getStudents();
+
+
+const student =
+students.find(
+s => s.id === currentUser.id
+);
+
+
+if(!student){
+
+notify("حدث خطأ في حساب الطالب");
+
+return;
+}
+
+
+if(!student.videoCode){
+
+notify("لا يوجد كود فيديو لحسابك");
+
+return;
+}
+
+
+if(entered !== student.videoCode){
+
+notify("كود الفيديو غير صحيح");
+
+return;
+}
+
+
+document
+.getElementById("videoLock_" + videoId)
+.classList.add("hidden");
+
+
+document
+.getElementById("videoPlayer_" + videoId)
+.classList.remove("hidden");
+
+
+notify("تم فتح الفيديو بنجاح");
+
+}
+
+
+/* =====================================================
+WATCH VIDEO
+===================================================== */
+
+function markVideoWatched(videoId){
+
+if(currentUser.role !== "student") return;
+
+
+const students = DB.getStudents();
+
+
+const index =
+students.findIndex(
+s =>
+s.id === currentUser.id
+);
+
+
+if(index === -1) return;
+
+
+if(!students[index].watchedVideos){
+
+students[index].watchedVideos=[];
+
+}
+
+
+if(
+!students[index]
+.watchedVideos
+.includes(videoId)
+){
+
+students[index]
+.watchedVideos
+.push(videoId);
+
+
+DB.saveStudents(students);
+
+
+currentUser.watchedVideos =
+students[index].watchedVideos;
+
+}
+
+}
+
+
+/* =====================================================
+PROFILE
+===================================================== */
+
+function showProfile(){
+
+if(currentUser.role !== "student") return;
+
+
+const content =
+document.getElementById("content");
+
+
+const classes = [
+
+"أولى إعدادي",
+"ثانية إعدادي",
+"ثالثة إعدادي",
+"أولى ثانوي",
+"ثانية ثانوي",
+"ثالثة ثانوي"
+
+];
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+👤 الملف الشخصي
+</h1>
+
+<p>
+يمكنك تعديل بياناتك وبيانات ولي الأمر
+</p>
+
+</div>
+
+
+<div class="section">
+
+<h2>
+بيانات الطالب
+</h2>
+
+
+<div class="field">
+
+<label>
+الاسم
+</label>
+
+<input
+id="editName"
+value="${escapeAttr(
+currentUser.name
+)}">
+
+</div>
+
+
+<div class="field">
+
+<label>
+رقم هاتف الطالب
+</label>
+
+<input
+id="editPhone"
+value="${escapeAttr(
+currentUser.phone
+)}">
+
+</div>
+
+
+<div class="field">
+
+<label>
+الصف الدراسي
+</label>
+
+<select id="editClass">
+
+${
+classes.map(c=>`
+
+<option
+${
+c === currentUser.className
+?
+"selected"
+:
+""
+}>
+
+${c}
+
+</option>
+
+`).join("")
+}
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>
+اسم المستخدم
+</label>
+
+<input
+value="${escapeAttr(
+currentUser.username
+)}"
+disabled>
+
+</div>
+
+
+<div class="field">
+
+<label>
+المادة
+</label>
+
+<input
+value="دراسات"
+disabled>
+
+</div>
+
+
+<div class="field">
+
+<label>
+المدرس
+</label>
+
+<input
+value="MR/Aiman Habib"
+disabled>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>
+👨‍👩‍👦 بيانات ولي الأمر
+</h2>
+
+
+<div class="field">
+
+<label>
+اسم ولي الأمر
+</label>
+
+<input
+id="editParentName"
+value="${escapeAttr(
+currentUser.parentName || ""
+)}">
+
+</div>
+
+
+<div class="field">
+
+<label>
+رقم هاتف ولي الأمر
+</label>
+
+<input
+id="editParentPhone"
+value="${escapeAttr(
+currentUser.parentPhone || ""
+)}">
+
+</div>
+
+
+<button
+class="primary"
+onclick="saveProfile()">
+
+حفظ جميع التعديلات
+
+</button>
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+SAVE PROFILE
+===================================================== */
+
+function saveProfile(){
+
+const name =
+document.getElementById("editName")
+.value.trim();
+
+const phone =
+document.getElementById("editPhone")
+.value.trim();
+
+const className =
+document.getElementById("editClass")
+.value;
+
+const parentName =
+document.getElementById("editParentName")
+.value.trim();
+
+const parentPhone =
+document.getElementById("editParentPhone")
+.value.trim();
+
+
+if(
+!name ||
+!phone ||
+!className ||
+!parentName ||
+!parentPhone
+){
+
+notify("من فضلك أكمل جميع البيانات");
+
+return;
+}
+
+
+const students = DB.getStudents();
+
+
+const index =
+students.findIndex(
+s =>
+s.id === currentUser.id
+);
+
+
+if(index === -1) return;
+
+
+students[index].name = name;
+students[index].phone = phone;
+students[index].className = className;
+students[index].parentName = parentName;
+students[index].parentPhone = parentPhone;
+
+
+DB.saveStudents(students);
+
+
+currentUser = {
+
+role:"student",
+
+...students[index]
+
+};
+
+
+updateSidebar();
+
+notify(
+"تم حفظ البيانات بنجاح"
+);
+
+showProfile();
+
+}
+
+
+/* =====================================================
+ADMIN
+===================================================== */
+
+function showAdmin(){
+
+if(currentUser.role !== "admin") return;
+
+
+const content =
+document.getElementById("content");
+
+
+content.innerHTML = `
+
+<div class="page-title">
+
+<h1>
+⚙️ لوحة تحكم الأدمن
+</h1>
+
+<p>
+MR/Aiman Habib
+-
+دراسات
+</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+عدد الطلاب
+</h3>
+
+<div class="number">
+${DB.getStudents().length}
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+عدد الفيديوهات
+</h3>
+
+<div class="number">
+${DB.getVideos().length}
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+عدد الامتحانات
+</h3>
+
+<div class="number">
+${DB.getExams().length}
+</div>
+
+</div>
+
+</div>
+
+
+<div class="admin-grid">
+
+
+<!-- RESULT -->
+
+<div class="section">
+
+<h2>
+📊 إضافة نتيجة طالب
+</h2>
+
+
+<div class="field">
+
+<label>
+الطالب
+</label>
+
+<select id="resultStudent">
+
+${studentOptions()}
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>
+اسم الامتحان
+</label>
+
+<input
+id="resultExam"
+placeholder="امتحان الدراسات">
+
+</div>
+
+
+<div class="field">
+
+<label>
+الدرجة
+</label>
+
+<input
+id="resultScore"
+type="number"
+placeholder="25">
+
+</div>
+
+
+<button
+class="primary"
+onclick="addResult()">
+
+إضافة النتيجة
+
+</button>
+
+</div>
+
+
+<!-- LESSON -->
+
+<div class="section">
+
+<h2>
+📅 مواعيد الدروس
+</h2>
+
+
+<div class="field">
+
+<label>
+الصف الدراسي
+</label>
+
+<select id="lessonClass">
+
+<option>أولى إعدادي</option>
+<option>ثانية إعدادي</option>
+<option>ثالثة إعدادي</option>
+<option>أولى ثانوي</option>
+<option>ثانية ثانوي</option>
+<option>ثالثة ثانوي</option>
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>
+اسم الدرس
+</label>
+
+<input
+id="lessonTitle"
+placeholder="الدرس الأول">
+
+</div>
+
+
+<div class="field">
+
+<label>
+التاريخ
+</label>
+
+<input
+id="lessonDate"
+type="date">
+
+</div>
+
+
+<div class="field">
+
+<label>
+الموعد
+</label>
+
+<input
+id="lessonTime"
+type="time">
+
+</div>
+
+
+<button
+class="primary"
+onclick="addLesson()">
+
+إضافة الموعد
+
+</button>
+
+</div>
+
+
+<!-- ONLINE EXAM -->
+
+<div class="section">
+
+<h2>
+📝 إضافة امتحان أونلاين
+</h2>
+
+
+<div class="field">
+
+<label>
+اسم الامتحان
+</label>
+
+<input
+id="onlineExamName"
+placeholder="امتحان الدراسات">
+
+</div>
+
+
+<div class="field">
+
+<label>
+الصف
+</label>
+
+<select id="onlineExamClass">
+
+<option>أولى إعدادي</option>
+<option>ثانية إعدادي</option>
+<option>ثالثة إعدادي</option>
+<option>أولى ثانوي</option>
+<option>ثانية ثانوي</option>
+<option>ثالثة ثانوي</option>
+<option>كل الصفوف</option>
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>
+عدد الأسئلة
+</label>
+
+<input
+id="onlineExamQuestions"
+type="number"
+min="1"
+value="10">
+
+</div>
+
+
+<button
+class="primary"
+onclick="addOnlineExam()">
+
+إضافة الامتحان
+
+</button>
+
+</div>
+
+
+<!-- VIDEO -->
+
+<div class="section">
+
+<h2>
+🎥 رفع فيديو
+</h2>
+
+
+<div class="field">
+
+<label>
+عنوان الفيديو
+</label>
+
+<input
+id="videoTitle"
+placeholder="عنوان الفيديو">
+
+</div>
+
+
+<div class="field">
+
+<label>
+الصف الدراسي
+</label>
+
+<select id="videoClass">
+
+<option>أولى إعدادي</option>
+<option>ثانية إعدادي</option>
+<option>ثالثة إعدادي</option>
+<option>أولى ثانوي</option>
+<option>ثانية ثانوي</option>
+<option>ثالثة ثانوي</option>
+<option>كل الصفوف</option>
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label>
+اختر الفيديو من الجهاز
+</label>
+
+<input
+id="videoFile"
+type="file"
+accept="video/*">
+
+</div>
+
+
+<button
+class="primary"
+onclick="uploadVideo()">
+
+رفع الفيديو
+
+</button>
+
+<p style="
+margin-top:12px;
+color:#777;
+font-size:13px;
+">
+
+اختر الفيديو نفسه من جهازك.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- STUDENTS -->
+
+<div class="section">
+
+<h2>
+👨‍🎓 الطلاب وبيانات أولياء الأمور
+</h2>
+
+<div id="studentsList">
+
+${studentsAdminList()}
+
+</div>
+
+</div>
+
+
+<!-- VIDEOS -->
+
+<div class="section">
+
+<h2>
+🎥 الفيديوهات والطلاب الذين شاهدوها
+</h2>
+
+${adminVideosList()}
+
+</div>
+
+
+<!-- LESSONS -->
+
+<div class="section">
+
+<h2>
+📅 مواعيد الدروس
+</h2>
+
+${adminLessonsList()}
+
+</div>
+
+
+<!-- EXAMS -->
+
+<div class="section">
+
+<h2>
+📝 الامتحانات الأونلاين
+</h2>
+
+${adminExamsList()}
+
+</div>
+
+`;
+
+}
+
+
+/* =====================================================
+STUDENT OPTIONS
+===================================================== */
+
+function studentOptions(){
+
+const students = DB.getStudents();
+
+
+if(!students.length){
+
+return `
+<option value="">
+لا يوجد طلاب
+</option>
+`;
+
+}
+
+
+return students.map(s=>`
+
+<option value="${s.id}">
+
+${escapeHTML(s.name)}
+-
+${escapeHTML(s.className)}
+
+</option>
+
+`).join("");
+
+}
+
+
+/* =====================================================
+ADD RESULT
+===================================================== */
+
+function addResult(){
+
+const studentId =
+Number(
+document.getElementById("resultStudent")
+.value
+);
+
+const examName =
+document.getElementById("resultExam")
+.value.trim();
+
+const score =
+document.getElementById("resultScore")
+.value;
+
+
+if(
+!studentId ||
+!examName ||
+score === ""
+){
+
+notify("أكمل بيانات النتيجة");
+
+return;
+
+}
+
+
+const students = DB.getStudents();
+
+
+const student =
+students.find(
+s => s.id === studentId
+);
+
+
+if(!student) return;
+
+
+student.lastExam = {
+
+examName:examName,
+
+score:score,
+
+date:
+new Date()
+.toLocaleDateString("ar-EG")
+
+};
+
+
+DB.saveStudents(students);
+
+notify("تم إضافة النتيجة للطالب");
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+ADD LESSON
+===================================================== */
+
+function addLesson(){
+
+const className =
+document.getElementById("lessonClass")
+.value;
+
+const title =
+document.getElementById("lessonTitle")
+.value.trim();
+
+const date =
+document.getElementById("lessonDate")
+.value;
+
+const time =
+document.getElementById("lessonTime")
+.value;
+
+
+if(!title || !date || !time){
+
+notify("أكمل بيانات الموعد");
+
+return;
+
+}
+
+
+const lessons = DB.getLessons();
+
+
+lessons.push({
+
+id:Date.now(),
+
+className:className,
+
+title:title,
+
+date:date,
+
+time:time,
+
+subject:"دراسات",
+
+teacher:"MR/Aiman Habib"
+
+});
+
+
+DB.saveLessons(lessons);
+
+notify("تم إضافة الموعد");
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+ADD ONLINE EXAM
+===================================================== */
+
+function addOnlineExam(){
+
+const name =
+document.getElementById("onlineExamName")
+.value.trim();
+
+const className =
+document.getElementById("onlineExamClass")
+.value;
+
+const questions =
+document.getElementById("onlineExamQuestions")
+.value;
+
+
+if(!name || !questions){
+
+notify("أكمل بيانات الامتحان");
+
+return;
+
+}
+
+
+const exams = DB.getExams();
+
+
+exams.push({
+
+id:Date.now(),
+
+name:name,
+
+className:className,
+
+questions:Number(questions),
+
+subject:"دراسات",
+
+teacher:"MR/Aiman Habib",
+
+date:
+new Date()
+.toLocaleDateString("ar-EG")
+
+});
+
+
+DB.saveExams(exams);
+
+notify("تم إضافة الامتحان");
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+UPLOAD VIDEO
+===================================================== */
+
+function uploadVideo(){
+
+const title =
+document.getElementById("videoTitle")
+.value.trim();
+
+const className =
+document.getElementById("videoClass")
+.value;
+
+const file =
+document.getElementById("videoFile")
+.files[0];
+
+
+if(!title || !file){
+
+notify(
+"اكتب عنوان الفيديو واختر الفيديو"
+);
+
+return;
+
+}
+
+
+if(!file.type.startsWith("video/")){
+
+notify("الملف المختار ليس فيديو");
+
+return;
+
+}
+
+
+const reader =
+new FileReader();
+
+
+reader.onload = function(e){
+
+const videos = DB.getVideos();
+
+
+videos.push({
+
+id:Date.now(),
+
+title:title,
+
+className:className,
+
+data:e.target.result,
+
+type:file.type,
+
+size:file.size,
+
+date:
+new Date()
+.toLocaleDateString("ar-EG"),
+
+teacher:"MR/Aiman Habib",
+
+subject:"دراسات"
+
+});
+
+
+try{
+
+DB.saveVideos(videos);
+
+notify("تم رفع الفيديو بنجاح");
+
+showAdmin();
+
+}catch(error){
+
+notify(
+"الفيديو كبير جداً على التخزين المحلي"
+);
+
+}
+
+};
+
+
+reader.readAsDataURL(file);
+
+}
+
+
+/* =====================================================
+ADMIN STUDENTS
+===================================================== */
+
+function studentsAdminList(){
+
+const students = DB.getStudents();
+
+
+if(!students.length){
+
+return `
+<div class="empty">
+لا يوجد طلاب
+</div>
+`;
+
+}
+
+
+return students.map(s=>`
+
+<div class="student-row">
+
+<h3>
+${escapeHTML(s.name)}
+</h3>
+
+<div>
+اسم المستخدم:
+${escapeHTML(s.username)}
+</div>
+
+<div>
+الصف:
+${escapeHTML(s.className)}
+</div>
+
+<div>
+هاتف الطالب:
+${escapeHTML(s.phone)}
+</div>
+
+<div>
+المادة:
+دراسات
+</div>
+
+
+<div class="code-box">
+
+كود الفيديو الخاص بالطالب
+
+<br>
+
+${escapeHTML(s.videoCode || "غير موجود")}
+
+</div>
+
+
+<button
+class="small-btn"
+style="margin-top:10px"
+onclick="regenerateStudentCode(${s.id})">
+
+🔄 تغيير كود الطالب
+
+</button>
+
+
+<div class="parent-box">
+
+<h3>
+👨‍👩‍👦 بيانات ولي الأمر
+</h3>
+
+<div>
+<b>اسم ولي الأمر:</b>
+${escapeHTML(
+s.parentName || "غير مسجل"
+)}
+</div>
+
+<div>
+<b>رقم هاتف ولي الأمر:</b>
+${escapeHTML(
+s.parentPhone || "غير مسجل"
+)}
+</div>
+
+</div>
+
+
+<div style="margin-top:12px">
+
+آخر نتيجة:
+
+${
+s.lastExam
+?
+escapeHTML(
+String(s.lastExam.score)
+)
+:
+"لا توجد"
+}
+
+</div>
+
+</div>
+
+`).join("");
+
+}
+
+
+/* =====================================================
+REGENERATE STUDENT CODE
+===================================================== */
+
+function regenerateStudentCode(id){
+
+if(currentUser.role !== "admin") return;
+
+
+const students = DB.getStudents();
+
+
+const student =
+students.find(
+s => s.id === id
+);
+
+
+if(!student){
+
+notify("الطالب غير موجود");
+
+return;
+
+}
+
+
+student.videoCode =
+generateVideoCode();
+
+
+DB.saveStudents(students);
+
+
+notify(
+"تم إنشاء كود جديد للطالب"
+);
+
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+ADMIN VIDEOS
+===================================================== */
+
+function adminVideosList(){
+
+const videos = DB.getVideos();
+
+const students = DB.getStudents();
+
+
+if(!videos.length){
+
+return `
+<div class="empty">
+لا توجد فيديوهات
+</div>
+`;
+
+}
+
+
+return videos
+.slice()
+.reverse()
+.map(v=>{
+
+const watchers =
+students.filter(
+s =>
+s.watchedVideos &&
+s.watchedVideos.includes(v.id)
+);
+
+
+return `
+
+<div class="video-card">
+
+<h3>
+${escapeHTML(v.title)}
+</h3>
+
+<div class="video-meta">
+
+الصف:
+${escapeHTML(v.className)}
+
+</div>
+
+<div class="video-meta">
+
+المدرس:
+MR/Aiman Habib
+
+</div>
+
+
+<div class="watchers">
+
+<strong>
+
+👁️
+عدد الطلاب الذين شاهدوا:
+${watchers.length}
+
+</strong>
+
+
+<div style="margin-top:10px">
+
+${
+watchers.length
+?
+watchers.map(s=>`
+
+<div class="watcher">
+
+${escapeHTML(s.name)}
+
+-
+${escapeHTML(s.className)}
+
+-
+${escapeHTML(s.phone)}
+
+</div>
+
+`).join("")
+:
+`
+
+<div
+style="
+margin-top:10px;
+color:#777;
+">
+
+لم يشاهد أي طالب الفيديو بعد.
+
+</div>
+
+`
+}
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+}).join("");
+
+}
+
+
+/* =====================================================
+ADMIN LESSONS
+===================================================== */
+
+function adminLessonsList(){
+
+const lessons = DB.getLessons();
+
+
+if(!lessons.length){
+
+return `
+<div class="empty">
+لا توجد مواعيد
+</div>
+`;
+
+}
+
+
+return lessons
+.slice()
+.reverse()
+.map(l=>`
+
+<div class="student-row">
+
+<h3>
+${escapeHTML(l.title)}
+</h3>
+
+<div>
+الصف:
+${escapeHTML(l.className)}
+</div>
+
+<div>
+التاريخ:
+${escapeHTML(l.date)}
+</div>
+
+<div>
+الموعد:
+${escapeHTML(l.time)}
+</div>
+
+<div>
+المدرس:
+MR/Aiman Habib
+</div>
+
+<button
+class="delete-btn"
+onclick="deleteLesson(${l.id})">
+
+حذف الموعد
+
+</button>
+
+</div>
+
+`).join("");
+
+}
+
+
+/* =====================================================
+ADMIN EXAMS
+===================================================== */
+
+function adminExamsList(){
+
+const exams = DB.getExams();
+
+
+if(!exams.length){
+
+return `
+<div class="empty">
+لا توجد امتحانات
+</div>
+`;
+
+}
+
+
+return exams
+.slice()
+.reverse()
+.map(e=>`
+
+<div class="student-row">
+
+<h3>
+${escapeHTML(e.name)}
+</h3>
+
+<div>
+الصف:
+${escapeHTML(e.className)}
+</div>
+
+<div>
+عدد الأسئلة:
+${e.questions}
+</div>
+
+<div>
+المادة:
+دراسات
+</div>
+
+<div>
+المدرس:
+MR/Aiman Habib
+</div>
+
+<button
+class="delete-btn"
+onclick="deleteExam(${e.id})">
+
+حذف الامتحان
+
+</button>
+
+</div>
+
+`).join("");
+
+}
+
+
+/* =====================================================
+DELETE LESSON
+===================================================== */
+
+function deleteLesson(id){
+
+const lessons =
+DB.getLessons()
+.filter(
+l => l.id !== id
+);
+
+
+DB.saveLessons(lessons);
+
+notify("تم حذف الموعد");
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+DELETE EXAM
+===================================================== */
+
+function deleteExam(id){
+
+const exams =
+DB.getExams()
+.filter(
+e => e.id !== id
+);
+
+
+DB.saveExams(exams);
+
+notify("تم حذف الامتحان");
+
+showAdmin();
+
+}
+
+
+/* =====================================================
+LOGOUT
+===================================================== */
+
+function logout(){
+
+currentUser = null;
+
+document.getElementById("loginUsername")
+.value = "";
+
+document.getElementById("loginPassword")
+.value = "";
+
+showLogin();
+
+}
+
+</script>
+
+</body>
+</html>
